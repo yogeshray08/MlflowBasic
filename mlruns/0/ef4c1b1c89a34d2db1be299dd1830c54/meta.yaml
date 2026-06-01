@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/yogeshray/Desktop/ml%20flow/mlruns/0/ef4c1b1c89a34d2db1be299dd1830c54/artifacts
+end_time: 1780336387401
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ef4c1b1c89a34d2db1be299dd1830c54
+run_name: painted-worm-645
+run_uuid: ef4c1b1c89a34d2db1be299dd1830c54
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780336382835
+status: 4
+tags: []
+user_id: yogeshray

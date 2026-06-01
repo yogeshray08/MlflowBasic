@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/yogeshray/Desktop/ml%20flow/mlruns/0/9a560ffefd0a458d8ec525a8cb273a4c/artifacts
+end_time: 1780336443839
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9a560ffefd0a458d8ec525a8cb273a4c
+run_name: peaceful-squirrel-98
+run_uuid: 9a560ffefd0a458d8ec525a8cb273a4c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780336440354
+status: 3
+tags: []
+user_id: yogeshray

@@ -1,0 +1,19 @@
+artifact_path: logistic_regression_model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.20
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 2.2.2
+model_uuid: 1e957c8b8f494311ad846b91e9406b3f
+run_id: 9a560ffefd0a458d8ec525a8cb273a4c
+utc_time_created: '2026-06-01 17:54:00.405515'
